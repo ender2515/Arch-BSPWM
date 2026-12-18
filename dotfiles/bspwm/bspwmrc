@@ -1,0 +1,57 @@
+!/usr/bin/env bash
+
+# Внешний вид и курсор
+export GTK_THEME=Dracula-pink-accent
+xrdb -merge ~/.Xresources
+xsetroot -cursor_name left_ptr
+setxkbmap -layout us,ru
+
+# Определение мониторов
+CONNECTED=$(xrandr -q | awk '/ connected/{print $1}')
+INTERNAL=$(echo "$CONNECTED" | grep -E '^(eDP|LVDS)' | head -n1)
+EXTERNAL=$(echo "$CONNECTED" | grep -vE '^(eDP|LVDS)' | head -n1)
+[ -z "$INTERNAL" ] && INTERNAL="$EXTERNAL" && EXTERNAL=""
+
+# Настройка экранов и воркспейсов
+if [ -n "$EXTERNAL" ]; then
+  xrandr --output "$INTERNAL" --mode 1920x1080 --pos 0x0 --rotate normal \
+         --output "$EXTERNAL" --primary --mode 2560x1440 --left-of "$INTERNAL" --rotate normal
+  bspc monitor "$EXTERNAL" -d 1 2 3 4 5
+  bspc monitor "$INTERNAL" -d 6 7 8 9
+  bspc wm -O "$EXTERNAL" "$INTERNAL"
+else
+  xrandr --output "$INTERNAL" --primary --mode 1920x1080 --pos 0x0 --rotate normal
+  bspc monitor "$INTERNAL" -d 1 2 3 4 5 6 7 8 9
+fi
+
+# Настройки bspwm
+bspc config focus_follows_pointer true
+bspc config focused_border_color "#7899FA"
+bspc config normal_border_color "#1f222b"
+bspc config active_border_color "#bd93f9"
+bspc config presel_feedback_color "#6272a4"
+
+bspc config border_width 5
+bspc config borderless_monocle true
+bspc config gapless_monocle false
+bspc config window_gap 17
+
+bspc config pointer_modifier mod4
+bspc config pointer_action1 move
+bspc config pointer_action2 resize_side
+bspc config pointer_action3 resize_corner
+
+bspc rule -a feh state=floating
+
+# Автозагрузка (запуск только если еще не запущено)
+run() { pgrep -x "$1" >/dev/null || "$@" & }
+
+run sxhkd
+run flameshot
+pgrep -x picom >/dev/null || picom --config ~/.config/picom/picom.conf &
+pgrep -f "greenclip daemon" >/dev/null || greenclip daemon &
+
+# Перезапуск панелей и уведомлений при обновлении конфига
+killall -q polybar dunst
+polybar default &>/tmp/polybar.log &
+dunst -config ~/.config/bspwm/dunstrc &
