@@ -1,4 +1,4 @@
-!/usr/bin/env bash
+#!/usr/bin/env bash
 
 # Внешний вид и курсор
 export GTK_THEME=Dracula-pink-accent
