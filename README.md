@@ -1,4 +1,4 @@
-<details open>
+<details>
 <summary>English</summary>
 # Arch-BSPWM
 Arch-BSPWM is a my personal desktop configuration for Arch Linux built around the BSPWM window manager.
@@ -49,7 +49,7 @@ All configurations are provided as-is. Depending on your system, some adjustment
 Made with ❤️ and Arch Linux.
 </details>
 
-<details open>
+<details>
 <summary>Русский</summary>
 # Arch-BSPWM
 
