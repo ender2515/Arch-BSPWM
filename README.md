@@ -1,6 +1,6 @@
+<details open>
+<summary>🇬🇧 English</summary>
 # Arch-BSPWM
-[![English](https://shields.io)](README.md)
-[![Русский](https://shields.io)](README.ru.md)
 Arch-BSPWM is a my personal desktop configuration for Arch Linux built around the BSPWM window manager.
 
 The project brings together a set of configuration files, scripts and desktop tools to create a lightweight and practical working environment.
@@ -47,3 +47,4 @@ All configurations are provided as-is. Depending on your system, some adjustment
 ---
 
 Made with ❤️ and Arch Linux.
+</details>
