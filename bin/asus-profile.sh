@@ -6,9 +6,9 @@ theme="$HOME/.config/rofi/catppuccin.rasi"
 current=$(asusctl profile get | awk '{print $NF}')
 
 # Пункты меню с иконками (требуется Nerd Font, который уже есть в сборке ZProger)
-quiet="Quiet (Тихий)"
-balanced="Balanced (Сбалансированный)"
-performance="Performance (Турбо)"
+quiet="Quiet"
+balanced="Balanced"
+performance="Performance"
 
 # Формируем список
 options="$quiet\n$balanced\n$performance"
