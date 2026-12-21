@@ -267,7 +267,7 @@ _(На ноутбуках с гибридной графикой запуска�
 
 
 ```
-sudo pacman -S xorg-server xorg-xinit xorg-xrandr bspwm sxhkd alacritty rofi picom feh polybar
+sudo pacman -S xorg-server xorg-xinit xorg-xrandr bspwm sxhkd alacritty rofi picom feh polybar ffmpeg gst-libav
 ```
 
 
