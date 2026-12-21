@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# This is a utilit for changing work profile of ASUS notebooks
+# This is a utility for changing the operating profile of ASUS laptops.
 theme="$HOME/.config/rofi/catppuccin.rasi"
 
 current=$(asusctl profile get | awk '{print $NF}')
