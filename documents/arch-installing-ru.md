@@ -96,7 +96,7 @@
 
 
 ```
-pacstrap -K /mnt base linux linux-headers linux-firmware amd-ucode base-devel nano git networkmanager pulseaudio pulseaudio-alsa pulseaudio-bluetooth pavucontrol
+pacstrap -K /mnt base linux linux-headers linux-firmware amd-ucode base-devel nano git networkmanager pipewire pipewire-pulse pavucontrol
 ```
 
 
@@ -267,7 +267,7 @@ _(На ноутбуках с гибридной графикой запуска�
 
 
 ```
-sudo pacman -S xorg-server xorg-xinit bspwm sxhkd alacritty rofi picom feh polybar
+sudo pacman -S xorg-server xorg-xinit xorg-xrandr bspwm sxhkd alacritty rofi picom feh polybar
 ```
 
 
