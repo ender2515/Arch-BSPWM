@@ -135,7 +135,7 @@ echo "archlinux" > /etc/hostname
 passwd
 
 # 4. Создание обычного пользователя с правами sudo (замените user на свой логин)
-useradd -m -G wheel -s /bin/ user
+useradd -m -G wheel -s /bin/bash user
 passwd user
 EDITOR=nano visudo # Найдите и раскомментируйте строку: %wheel ALL=(ALL:ALL) ALL
 
