@@ -131,7 +131,7 @@ locale-gen
 echo "LANG=en_US.UTF-8" > /etc/locale.conf
 
 # 3. Имя хоста и пароль администратора (root)
-echo "arch-pc" > /etc/hostname
+echo "archlinux" > /etc/hostname
 passwd
 
 # 4. Создание обычного пользователя с правами sudo (замените user на свой логин)
