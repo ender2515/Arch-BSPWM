@@ -1,22 +1,17 @@
 #!/usr/bin/env bash
-
+# This is a utilit for changing work profile of ASUS notebooks
 theme="$HOME/.config/rofi/catppuccin.rasi"
 
-# Получаем текущий активный профиль
 current=$(asusctl profile get | awk '{print $NF}')
 
-# Пункты меню с иконками (требуется Nerd Font, который уже есть в сборке ZProger)
 quiet="Quiet"
 balanced="Balanced"
 performance="Performance"
 
-# Формируем список
 options="$quiet\n$balanced\n$performance"
 
-# Запускаем rofi (используем стандартный стиль или тему из сборки)
 chosen="$(echo -e "$options" | rofi -dmenu -i -p "Профиль [$current]" -theme-str 'window {width: 350px;} listview {lines: 3;}')"
 
-# Обрабатываем выбор
 case $chosen in
     "$quiet")
         asusctl profile set Quiet
