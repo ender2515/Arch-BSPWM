@@ -85,7 +85,10 @@
     
 
 4. Установка ядра, микрокода, сети и звука
-
+Настройте зеркала
+```
+reflector --country Russia,Germany,Belarus --protocol https --latest 15 --sort rate --save /etc/pacman.d/mirrorlist
+```
 Выберите пакет микрокода в зависимости от вашего процессора:
 
 - Для процессоров **AMD** — `amd-ucode`
