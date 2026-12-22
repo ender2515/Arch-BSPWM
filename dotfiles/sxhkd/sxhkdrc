@@ -16,7 +16,7 @@ super + {w,shift + w}
     
 # Launch Rofi Menu
 super + {d,x}
-    {setxkbmap -layout us;rofi -m -1 -show drun,setxkbmap -layout us; sh $HOME/bin/powermenu}
+    {setxkbmap -layout us;rofi -m -1 -show drun,setxkbmap -layout us; rofi -show power}
 
 # Launch Applications
 super + shift + {c,v,x,q,k}
