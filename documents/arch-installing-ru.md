@@ -260,14 +260,10 @@ sudo pacman -Syu
 
 _(На ноутбуках с гибридной графикой запускайте тяжелые программы на дискретной карте через префикс `prime-run`, например: `prime-run steam`)._
 
-3. Установка Xorg, bspwm, sxhkd и базового набора утилит
-
-Установите графический сервер, оконный менеджер, демон горячих клавиш, терминал, меню запуска приложений, композитор, утилиту для обоев и панель:
-
-
-
+3. Установка Xorg, bspwm, sxhkd и дополнительных утилит
+установите окружение и дополнения (по желанию):
 ```
-sudo pacman -S xorg-server xorg-xinit xorg-xrandr bspwm sxhkd alacritty rofi picom feh polybar ffmpeg gst-libav
+sudo pacman -S xorg-server xorg-xinit xorg-xrandr bspwm sxhkd alacritty rofi picom feh polybar ffmpeg gst-libav openvpn networkmanager-openvpn
 ```
 
 
