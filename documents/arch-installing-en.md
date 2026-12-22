@@ -1,44 +1,77 @@
-Below is a universal guide for installing Arch Linux, divided into a base console system (with NetworkManager and PulseAudio) and the subsequent installation of a graphical environment (bspwm + sxhkd) with options for any CPU and GPU configuration.
+Below is a universal guide to installing Arch Linux, divided into two parts: setting up a minimal base system (with NetworkManager and audio support via PipeWire) and subsequently installing a graphical environment (bspwm + sxhkd), with different configurations for various CPU and GPU setups.
 
-Part 1. Installing a Clean Base System of Arch Linux
+Part 1. Installing a Clean Arch Linux Base System
+1. BIOS / UEFI Preparation
 
+Before booting from the installation USB drive, enter your BIOS/UEFI settings (usually by pressing F2, Del, F10, or F12, depending on the manufacturer) and check the following three settings:
 
-1. Preparing BIOS / UEFI
+Secure Boot: Disabled (the standard Arch Linux ISO image is not signed).
+Fast Boot: Disabled (fast boot may interfere with USB drive and hardware initialization).
+Storage controller mode (SATA / NVMe / VMD): Select AHCI. On laptops (especially ASUS, Acer, and Lenovo models), Intel VMD or RAID mode is often enabled by default, which may prevent the installer from detecting your storage drive.
 
-Before booting from the installation USB flash drive, enter the BIOS (using the F2, Del, F10, or F12 keys depending on the manufacturer) and check three settings:
-• Secure Boot: Disabled (the standard Arch ISO image is unsigned).
-• Fast Boot: Disabled (fast boot can interfere with the initialization of the USB drive and devices).
-• Storage Controller Mode (SATA / NVMe / VMD): select AHCI. On laptops (especially ASUS, Acer, Lenovo), Intel VMD or RAID mode is often enabled by default, which prevents the installer from detecting the drive.
-Save your settings and boot from the USB flash drive via the Boot Menu (Esc, F8, F11, or F12).
+Save the settings and boot from the USB drive using the Boot Menu (usually Esc, F8, F11, or F12).
 
-2. Connecting to the Network and Partitioning the Disk
+2. Connecting to the Internet and Partitioning the Drive
 
-Once booted into the installer console (root@archiso ~ #):
-1. Connect to the internet:
-	• If using an Ethernet cable, the internet will work automatically.
-	• If using Wi-Fi, connect via iwctl:bash
+After booting into the installation environment (root@archiso ~ #):
+
+1. Connect to the internet
+If you are using an Ethernet cable, the internet connection should work automatically.
+If you are using Wi-Fi, connect using iwctl:
+bash
 iwctl
-# Inside the shell:
-device list                         # Find your adapter name (usually wlan0)
-station wlan0 scan                  # Scan for networks
-station wlan0 get-networks          # List available networks
-station wlan0 connect "WiFi_Name"   # Enter password
+
+# Inside the iwctl shell:
+device list                     # Find your wireless adapter (usually wlan0)
+station wlan0 scan              # Scan for available networks
+station wlan0 get-networks      # List available networks
+station wlan0 connect "WiFi_Name"  # Enter your Wi-Fi password
 exit
-Use code with caution.
-Check your connection (ping -c 3 archlinux.org) and synchronize the system clock:bash
+
+
+Check your connection:
+
+bash
+ping -c 3 archlinux.org
+
+
+Synchronize the system clock:
+
+bash
 timedatectl set-ntp true
-Use code with caution.
-2. Partition the drive:
-Find your drive's name using the lsblk command (for NVMe SSDs, it is usually /dev/nvme0n1; for SATA SSDs/HDDs, it is /dev/sda). Launch the partitioner:bash
-cfdisk /dev/disk_name
-Use code with caution.
-Select the gpt partition table (for UEFI systems) and create 3 partitions (New -> size -> Type):
-	• Partition 1 (Bootloader): 512M -> type EFI System.
-	• Partition 2 (Swap): 4G–8G (or equal to RAM size if you need hibernation) -> type Linux swap.
-	• Partition 3 (System): all remaining space -> type Linux filesystem.
-Select Write (type yes) and exit (Quit).
-3. Format and mount the partitions:
-(Below is an example for NVMe; for SATA drives, the partitions will be named /dev/sda1, /dev/sda2, /dev/sda3):bash
+
+2. Partition your storage drive
+
+Identify your drive using:
+
+bash
+lsblk
+
+
+For reference:
+
+NVMe SSD: usually /dev/nvme0n1
+SATA SSD/HDD: usually /dev/sda
+
+Launch the partition editor:
+
+bash
+cfdisk /dev/your_drive
+
+
+Select the GPT partition table (for UEFI systems) and create three partitions (New -> size -> Type):
+
+Partition 1 (EFI Boot): 512M -> type EFI System.
+Partition 2 (Swap): 4G–8G (or an amount based on your RAM capacity if you plan to use hibernation) -> type Linux swap.
+Partition 3 (Root): All remaining space -> type Linux filesystem.
+
+Select Write, type yes to confirm, and exit using Quit.
+
+3. Format and mount the partitions
+
+(The following example is for an NVMe drive. For SATA drives, the partitions will be named /dev/sda1, /dev/sda2, and /dev/sda3.)
+
+bash
 mkfs.fat -F 32 /dev/nvme0n1p1
 mkswap /dev/nvme0n1p2
 swapon /dev/nvme0n1p2
@@ -46,151 +79,92 @@ mkfs.ext4 /dev/nvme0n1p3
 
 mount /dev/nvme0n1p3 /mnt
 mount --mkdir /dev/nvme0n1p1 /mnt/boot
-Use code with caution.
 
-3. Installing the Kernel, Microcode, Network, and Audio
+3. Installing the Kernel, CPU Microcode, Networking, and Audio
 
-Choose the microcode package depending on your processor:
-• For AMD processors — amd-ucode
-• For Intel processors — intel-ucode
-Install the base system, kernel, firmware, chosen microcode, NetworkManager, and PulseAudio:
+Choose the CPU microcode package according to your processor:
+
+AMD processors: amd-ucode
+Intel processors: intel-ucode
+
+Install the base system, kernel, kernel headers, firmware, the appropriate CPU microcode, NetworkManager, and audio packages:
+
 bash
 pacstrap -K /mnt base linux linux-headers linux-firmware amd-ucode base-devel nano git networkmanager pipewire pipewire-pulse pavucontrol
-Use code with caution.
-(Replace amd-ucode with intel-ucode if you have an Intel processor).
-Generate the fstab file and enter the installed system:
+
+
+(Replace amd-ucode with intel-ucode if you have an Intel processor.)
+
+Generate the filesystem table and enter your newly installed system:
+
 bash
 genfstab -U /mnt >> /mnt/etc/fstab
 arch-chroot /mnt
-Use code with caution.
 
-4. Basic System Configuration and GRUB Bootloader
+4. Basic System Configuration and GRUB Bootloader Installation
 
-Perform the configuration inside arch-chroot:
+Perform the following configuration steps inside arch-chroot:
+
 bash
-# 1. Time zone (specify your region/city)
+# 1. Set the time zone (replace with your region/city)
 ln -sf /usr/share/zoneinfo/Europe/Moscow /etc/localtime
 hwclock --systohc
 
-# 2. Localization (in /etc/locale.gen uncomment en_US.UTF-8 and ru_RU.UTF-8)
+# 2. Configure localization
+# Uncomment en_US.UTF-8 and ru_RU.UTF-8 in /etc/locale.gen
 nano /etc/locale.gen
 locale-gen
 echo "LANG=en_US.UTF-8" > /etc/locale.conf
 
-# 3. Hostname and administrator (root) password
+# 3. Set the hostname and root password
 echo "archlinux" > /etc/hostname
 passwd
 
-# 4. Create a regular user with sudo privileges (replace user with your username)
+# 4. Create a regular user with sudo privileges
+# Replace "user" with your desired username
 useradd -m -G wheel -s /bin/bash user
 passwd user
-EDITOR=nano visudo # Find and uncomment the line: %wheel ALL=(ALL:ALL) ALL
 
-# 5. Enable the network service at startup
+# Find and uncomment the following line:
+EDITOR=nano visudo
+# %wheel ALL=(ALL:ALL) ALL
+
+# 5. Enable the network service
 systemctl enable NetworkManager
 
-# 6. Install the GRUB bootloader (for UEFI)
+# 6. Install the GRUB bootloader (for UEFI systems)
 pacman -S grub efibootmgr
 grub-install --target=x86_64-efi --efi-directory=/boot --bootloader-id=GRUB
 grub-mkconfig -o /boot/grub/grub.cfg
-Use code with caution.
-Exit chroot, unmount the partitions, and reboot the computer (remove the USB drive):
+
+
+Exit chroot, unmount the partitions, and reboot your computer (remove the USB drive):
+
 bash
 exit
 umount -R /mnt
 reboot
-Use code with caution.
 
-Part 2. Installing a Graphical Environment from a Clean System
+Part 2. Installing the Graphical Environment on a Clean System
 
-After rebooting, you will land in a clean console (tty1). Log in with your regular user (user).
+After rebooting, you will be greeted by a clean console (tty1). Log in using your regular user account (user).
 
-1. Connecting to the Network and Updating the Package Database
+1. Connecting to the Internet and Updating the Package Database
 
-If using Wi-Fi, connect via nmcli (or the text-based UI nmtui):
+If you are using Wi-Fi, connect using nmcli (or the interactive terminal interface nmtui):
+
 bash
 nmcli device wifi connect "WiFi_Name" password "WiFi_Password"
 sudo pacman -Syu
-Use code with caution.
 
-2. Installing Video Drivers for Your Hardware
+2. Installing Graphics Drivers for Your Hardware
 
-Choose one of the matching options depending on the GPU configuration in your PC or laptop:
-• Integrated or dedicated AMD graphics onlybash
+Choose one of the appropriate configurations based on the graphics hardware installed in your desktop PC or laptop.
+
+AMD graphics only (integrated or discrete GPU)
+bash
 sudo pacman -S mesa xf86-video-amdgpu vulkan-radeon
-Use code with caution.
-• Intel graphics only (integrated UHD/Iris or dedicated Arc)bash
-sudo pacman -S mesa xf86-video-intel vulkan-intel
-Use code with caution.
-(Note: for modern Intel processors starting from the 10th generation, you can skip the xf86-video-intel package — the modesetting driver built into Xorg works more reliably).
-• Dedicated NVIDIA GPU only (desktop PC)bash
-sudo pacman -S nvidia-dkms nvidia-utils
-Use code with caution.
-(For RTX 2000 series GPUs and newer, you can use the open-source kernel module nvidia-open-dkms instead of nvidia-dkms).
-• Hybrid laptop graphics — AMD + NVIDIA (Optimus)bash
-sudo pacman -S mesa xf86-video-amdgpu vulkan-radeon nvidia-dkms nvidia-utils nvidia-prime
-Use code with caution.
-• Hybrid laptop graphics — Intel + NVIDIA (Optimus)bash
-sudo pacman -S mesa vulkan-intel nvidia-dkms nvidia-utils nvidia-prime
-Use code with caution.
-Additional step for NVIDIA GPU owners only:
-To avoid screen tearing and sleep/suspend issues, enable early module loading:
-1. Open sudo nano /etc/mkinitcpio.conf and add the modules to MODULES=():
-	• For AMD + NVIDIA: MODULES=(amdgpu nvidia nvidia_modeset nvidia_uvm nvidia_drm)
-	• For Intel + NVIDIA: MODULES=(i915 nvidia nvidia_modeset nvidia_uvm nvidia_drm)
-	• For NVIDIA only: MODULES=(nvidia nvidia_modeset nvidia_uvm nvidia_drm)
-2. Open sudo nano /etc/default/grub and add the nvidia_drm.modeset=1 parameter to the GRUB_CMDLINE_LINUX_DEFAULT line.
-3. Regenerate the kernel images and bootloader configuration:bash
-sudo mkinitcpio -P
-sudo grub-mkconfig -o /boot/grub/grub.cfg
-Use code with caution.
-(On laptops with hybrid graphics, run heavy applications on the dedicated GPU using the prime-run prefix, for example: prime-run steam).
 
-3. Installing Xorg, bspwm, sxhkd, and Additional Utilities
-
-Install the environment and optional extras:
+Intel graphics only (integrated UHD/Iris or discrete Arc GPU)
 bash
-sudo pacman -S xorg-server xorg-xinit xorg-xrandr bspwm sxhkd alacritty rofi picom feh polybar ffmpeg gst-libav openvpn networkmanager-openvpn
-Use code with caution.
-
-4. Configuring bspwm, sxhkd, and X Session Startup
-
-Copy the configuration templates to your user's home directory:
-bash
-mkdir -p ~/.config/{bspwm,sxhkd}
-cp /usr/share/doc/bspwm/examples/bspwmrc ~/.config/bspwm/
-cp /usr/share/doc/bspwm/examples/sxhkdrc ~/.config/sxhkd/
-chmod +x ~/.config/bspwm/bspwmrc
-Use code with caution.
-1. Configure hotkeys (~/.config/sxhkd/sxhkdrc):
-Open the file (nano ~/.config/sxhkd/sxhkdrc) and at the very top, replace the default urxvt terminal with alacritty, and set rofi as the application launcher:text
-# terminal (Super/Win + Enter)
-super + Return
-    alacritty
-
-# application launcher (Super/Win + Space)
-super + @space
-    rofi -show drun
-Use code with caution.
-2. Check autostart in ~/.config/bspwm/bspwmrc:
-Open nano ~/.config/bspwm/bspwmrc and ensure the hotkey daemon (sxhkd &) is launched at the beginning of the file. You can also add the compositor (picom &) there to run in the background.
-3. Create the graphical startup file ~/.xinitrc:bash
-nano ~/.xinitrc
-Use code with caution.
-Paste the following lines and save:bash
-#!/bin/sh
-sxhkd &
-exec bspwm
-Use code with caution.
-
-5. Launching the Desktop
-
-If you installed NVIDIA drivers, reboot first (sudo reboot) so the kernel parameters take effect. Log in with your user in the console and start the graphical environment:
-bash
-startx
-Use code with caution.
-Basic default keybindings:
-• Win + Enter — open the Alacritty terminal.
-• Win + W — close the active window.
-• Win + 1–9 — switch workspaces.
-• Win + Alt + Q — exit the bspwm session and return to the console.
+sudo pacman -S mesa xf86-video
