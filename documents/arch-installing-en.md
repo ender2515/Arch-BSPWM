@@ -167,4 +167,144 @@ sudo pacman -S mesa xf86-video-amdgpu vulkan-radeon
 
 Intel graphics only (integrated UHD/Iris or discrete Arc GPU)
 bash
-sudo pacman -S mesa xf86-video
+sudo pacman -S mesa xf86-video-intel vulkan-intel
+
+
+(Note: For modern Intel processors starting with the 10th generation, installing xf86-video-intel is optional. The built-in Xorg modesetting driver generally provides better stability.)
+
+NVIDIA discrete GPU only (desktop PC)
+bash
+sudo pacman -S nvidia-dkms nvidia-utils
+
+
+(For RTX 2000-series GPUs and newer, you can use the open kernel module package nvidia-open-dkms instead of nvidia-dkms.)
+
+Hybrid graphics: AMD + NVIDIA (Optimus laptops)
+bash
+sudo pacman -S mesa xf86-video-amdgpu vulkan-radeon nvidia-dkms nvidia-utils nvidia-prime
+
+Hybrid graphics: Intel + NVIDIA (Optimus laptops)
+bash
+sudo pacman -S mesa vulkan-intel nvidia-dkms nvidia-utils nvidia-prime
+
+Additional configuration for NVIDIA GPU users only
+
+To avoid screen tearing and sleep-related issues, configure early loading of the NVIDIA kernel modules.
+
+Open the configuration file:
+bash
+sudo nano /etc/mkinitcpio.conf
+
+
+Add the appropriate modules to MODULES=():
+
+AMD + NVIDIA:
+bash
+MODULES=(amdgpu nvidia nvidia_modeset nvidia_uvm nvidia_drm)
+
+Intel + NVIDIA:
+bash
+MODULES=(i915 nvidia nvidia_modeset nvidia_uvm nvidia_drm)
+
+NVIDIA only:
+bash
+MODULES=(nvidia nvidia_modeset nvidia_uvm nvidia_drm)
+
+Open the GRUB configuration file:
+bash
+sudo nano /etc/default/grub
+
+
+Add the following parameter to the GRUB_CMDLINE_LINUX_DEFAULT line:
+
+bash
+nvidia_drm.modeset=1
+
+Regenerate the kernel initramfs images and update the GRUB configuration:
+bash
+sudo mkinitcpio -P
+sudo grub-mkconfig -o /boot/grub/grub.cfg
+
+
+(On laptops with hybrid graphics, you can launch demanding applications using the discrete GPU by adding the prime-run prefix. For example: prime-run steam.)
+
+3. Installing Xorg, bspwm, sxhkd, and Additional Utilities
+
+Install the graphical environment and optional utilities:
+
+bash
+sudo pacman -S xorg-server xorg-xinit xorg-xrandr bspwm sxhkd alacritty rofi picom feh polybar ffmpeg gst-libav openvpn networkmanager-openvpn
+
+4. Configuring bspwm, sxhkd, and X Session Startup
+
+Copy the default configuration templates into your home directory:
+
+bash
+mkdir -p ~/.config/{bspwm,sxhkd}
+cp /usr/share/doc/bspwm/examples/bspwmrc ~/.config/bspwm/
+cp /usr/share/doc/bspwm/examples/sxhkdrc ~/.config/sxhkd/
+chmod +x ~/.config/bspwm/bspwmrc
+
+1. Configure keyboard shortcuts (~/.config/sxhkd/sxhkdrc)
+
+Open the configuration file:
+
+bash
+nano ~/.config/sxhkd/sxhkdrc
+
+
+At the beginning of the file, replace the default terminal emulator urxvt with alacritty. Also, configure rofi as the application launcher:
+
+bash
+# Terminal (Super/Win + Enter)
+super + Return
+    alacritty
+
+# Application launcher (Super/Win + Space)
+super + @space
+    rofi -show drun
+
+2. Check automatic startup in ~/.config/bspwm/bspwmrc
+
+Open the file:
+
+bash
+nano ~/.config/bspwm/bspwmrc
+
+
+Make sure the keyboard shortcut daemon (sxhkd &) is started near the beginning of the file.
+
+You can also add the compositor to the startup sequence:
+
+bash
+picom &
+
+3. Create the X session startup file (~/.xinitrc)
+
+Create or open the file:
+
+bash
+nano ~/.xinitrc
+
+
+Insert the following lines and save the file:
+
+bash
+#!/bin/sh
+sxhkd &
+exec bspwm
+
+5. Starting the Desktop Environment
+
+If you installed NVIDIA drivers, reboot first (sudo reboot) to apply the kernel parameters.
+
+Log in to your regular user account from the console and start the graphical environment:
+
+bash
+startx
+
+Default Keyboard Shortcuts
+Win + Enter — Open the Alacritty terminal.
+Win + W — Close the active window.
+Win + 1–9 — Switch between workspaces.
+Win + Alt + Q — Exit the bspwm session and return to the console.
