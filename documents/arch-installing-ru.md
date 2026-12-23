@@ -143,7 +143,7 @@ passwd user
 EDITOR=nano visudo # Найдите и раскомментируйте строку: %wheel ALL=(ALL:ALL) ALL
 
 # 5. Автозапуск службы сети
-systemctl enable NetworkManageпопол
+systemctl enable NetworkManager
 
 # 6. Установка загрузчика GRUB (для UEFI)
 pacman -S grub efibootmgr
