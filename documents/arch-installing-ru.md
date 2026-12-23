@@ -266,7 +266,7 @@ _(На ноутбуках с гибридной графикой запуска�
 3. Установка Xorg, bspwm, sxhkd и дополнительных утилит
 установите окружение и дополнения (по желанию):
 ```
-sudo pacman -S xorg-server xorg-xinit xorg-xrandr bspwm sxhkd alacritty rofi picom feh polybar ffmpeg gst-libav openvpn networkmanager-openvpn
+sudo pacman -S xorg-server xorg-xinit xorg-xrandr bspwm sxhkd alacritty rofi picom feh polybar ffmpeg gst-libav openvpn networkmanager-openvpn dunst noto-fonts ttf-jetbrains-mono-nerd
 ```
 
 
