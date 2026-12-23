@@ -124,7 +124,7 @@ arch-chroot /mnt
 
 
 ```
-# 1. Часовой пояс (укажите свой регион/город)
+# 1. Часовой пояс. Укажите свой регион/город (полный список регионов и городов в zoneinfo_cities.txt) 
 ln -sf /usr/share/zoneinfo/Europe/Moscow /etc/localtime
 hwclock --systohc
 
@@ -143,7 +143,7 @@ passwd user
 EDITOR=nano visudo # Найдите и раскомментируйте строку: %wheel ALL=(ALL:ALL) ALL
 
 # 5. Автозапуск службы сети
-systemctl enable NetworkManager
+systemctl enable NetworkManageпопол
 
 # 6. Установка загрузчика GRUB (для UEFI)
 pacman -S grub efibootmgr
