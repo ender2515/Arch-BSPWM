@@ -1,0 +1,489 @@
+Abidjan:/usr/share/zoneinfo/Africa/Abidjan
+Accra:/usr/share/zoneinfo/Africa/Accra
+Addis Ababa:/usr/share/zoneinfo/Africa/Addis_Ababa
+Algiers:/usr/share/zoneinfo/Africa/Algiers
+Asmara:/usr/share/zoneinfo/Africa/Asmara
+Asmera:/usr/share/zoneinfo/Africa/Asmera
+Bamako:/usr/share/zoneinfo/Africa/Bamako
+Bangui:/usr/share/zoneinfo/Africa/Bangui
+Banjul:/usr/share/zoneinfo/Africa/Banjul
+Bissau:/usr/share/zoneinfo/Africa/Bissau
+Blantyre:/usr/share/zoneinfo/Africa/Blantyre
+Brazzaville:/usr/share/zoneinfo/Africa/Brazzaville
+Bujumbura:/usr/share/zoneinfo/Africa/Bujumbura
+Cairo:/usr/share/zoneinfo/Africa/Cairo
+Casablanca:/usr/share/zoneinfo/Africa/Casablanca
+Ceuta:/usr/share/zoneinfo/Africa/Ceuta
+Conakry:/usr/share/zoneinfo/Africa/Conakry
+Dakar:/usr/share/zoneinfo/Africa/Dakar
+Dar es Salaam:/usr/share/zoneinfo/Africa/Dar_es_Salaam
+Djibouti:/usr/share/zoneinfo/Africa/Djibouti
+Douala:/usr/share/zoneinfo/Africa/Douala
+El Aaiun:/usr/share/zoneinfo/Africa/El_Aaiun
+Freetown:/usr/share/zoneinfo/Africa/Freetown
+Gaborone:/usr/share/zoneinfo/Africa/Gaborone
+Harare:/usr/share/zoneinfo/Africa/Harare
+Johannesburg:/usr/share/zoneinfo/Africa/Johannesburg
+Juba:/usr/share/zoneinfo/Africa/Juba
+Kampala:/usr/share/zoneinfo/Africa/Kampala
+Khartoum:/usr/share/zoneinfo/Africa/Khartoum
+Kigali:/usr/share/zoneinfo/Africa/Kigali
+Kinshasa:/usr/share/zoneinfo/Africa/Kinshasa
+Lagos:/usr/share/zoneinfo/Africa/Lagos
+Libreville:/usr/share/zoneinfo/Africa/Libreville
+Lome:/usr/share/zoneinfo/Africa/Lome
+Luanda:/usr/share/zoneinfo/Africa/Luanda
+Lubumbashi:/usr/share/zoneinfo/Africa/Lubumbashi
+Lusaka:/usr/share/zoneinfo/Africa/Lusaka
+Malabo:/usr/share/zoneinfo/Africa/Malabo
+Maputo:/usr/share/zoneinfo/Africa/Maputo
+Maseru:/usr/share/zoneinfo/Africa/Maseru
+Mbabane:/usr/share/zoneinfo/Africa/Mbabane
+Mogadishu:/usr/share/zoneinfo/Africa/Mogadishu
+Monrovia:/usr/share/zoneinfo/Africa/Monrovia
+Nairobi:/usr/share/zoneinfo/Africa/Nairobi
+Ndjamena:/usr/share/zoneinfo/Africa/Ndjamena
+Niamey:/usr/share/zoneinfo/Africa/Niamey
+Nouakchott:/usr/share/zoneinfo/Africa/Nouakchott
+Ouagadougou:/usr/share/zoneinfo/Africa/Ouagadougou
+Porto-Novo:/usr/share/zoneinfo/Africa/Porto-Novo
+Sao Tome:/usr/share/zoneinfo/Africa/Sao_Tome
+Timbuktu:/usr/share/zoneinfo/Africa/Timbuktu
+Tripoli:/usr/share/zoneinfo/Africa/Tripoli
+Tunis:/usr/share/zoneinfo/Africa/Tunis
+Windhoek:/usr/share/zoneinfo/Africa/Windhoek
+Adak:/usr/share/zoneinfo/America/Adak
+Anchorage:/usr/share/zoneinfo/America/Anchorage
+Anguilla:/usr/share/zoneinfo/America/Anguilla
+Antigua:/usr/share/zoneinfo/America/Antigua
+Araguaina:/usr/share/zoneinfo/America/Araguaina
+Buenos Aires:/usr/share/zoneinfo/America/Argentina/Buenos_Aires
+Catamarca:/usr/share/zoneinfo/America/Argentina/Catamarca
+ComodRivadavia:/usr/share/zoneinfo/America/Argentina/ComodRivadavia
+Cordoba:/usr/share/zoneinfo/America/Argentina/Cordoba
+Jujuy:/usr/share/zoneinfo/America/Argentina/Jujuy
+La Rioja:/usr/share/zoneinfo/America/Argentina/La_Rioja
+Mendoza:/usr/share/zoneinfo/America/Argentina/Mendoza
+Rio Gallegos:/usr/share/zoneinfo/America/Argentina/Rio_Gallegos
+Salta:/usr/share/zoneinfo/America/Argentina/Salta
+San Juan:/usr/share/zoneinfo/America/Argentina/San_Juan
+San Luis:/usr/share/zoneinfo/America/Argentina/San_Luis
+Tucuman:/usr/share/zoneinfo/America/Argentina/Tucuman
+Ushuaia:/usr/share/zoneinfo/America/Argentina/Ushuaia
+Aruba:/usr/share/zoneinfo/America/Aruba
+Asuncion:/usr/share/zoneinfo/America/Asuncion
+Atikokan:/usr/share/zoneinfo/America/Atikokan
+Atka:/usr/share/zoneinfo/America/Atka
+Bahia:/usr/share/zoneinfo/America/Bahia
+Bahia Banderas:/usr/share/zoneinfo/America/Bahia_Banderas
+Barbados:/usr/share/zoneinfo/America/Barbados
+Belem:/usr/share/zoneinfo/America/Belem
+Belize:/usr/share/zoneinfo/America/Belize
+Blanc-Sablon:/usr/share/zoneinfo/America/Blanc-Sablon
+Boa Vista:/usr/share/zoneinfo/America/Boa_Vista
+Bogota:/usr/share/zoneinfo/America/Bogota
+Boise:/usr/share/zoneinfo/America/Boise
+Buenos Aires:/usr/share/zoneinfo/America/Buenos_Aires
+Cambridge Bay:/usr/share/zoneinfo/America/Cambridge_Bay
+Campo Grande:/usr/share/zoneinfo/America/Campo_Grande
+Cancun:/usr/share/zoneinfo/America/Cancun
+Caracas:/usr/share/zoneinfo/America/Caracas
+Catamarca:/usr/share/zoneinfo/America/Catamarca
+Cayenne:/usr/share/zoneinfo/America/Cayenne
+Cayman:/usr/share/zoneinfo/America/Cayman
+Chicago:/usr/share/zoneinfo/America/Chicago
+Chihuahua:/usr/share/zoneinfo/America/Chihuahua
+Ciudad Juarez:/usr/share/zoneinfo/America/Ciudad_Juarez
+Coral Harbour:/usr/share/zoneinfo/America/Coral_Harbour
+Cordoba:/usr/share/zoneinfo/America/Cordoba
+Costa Rica:/usr/share/zoneinfo/America/Costa_Rica
+Coyhaique:/usr/share/zoneinfo/America/Coyhaique
+Creston:/usr/share/zoneinfo/America/Creston
+Cuiaba:/usr/share/zoneinfo/America/Cuiaba
+Curacao:/usr/share/zoneinfo/America/Curacao
+Danmarkshavn:/usr/share/zoneinfo/America/Danmarkshavn
+Dawson:/usr/share/zoneinfo/America/Dawson
+Dawson Creek:/usr/share/zoneinfo/America/Dawson_Creek
+Denver:/usr/share/zoneinfo/America/Denver
+Detroit:/usr/share/zoneinfo/America/Detroit
+Dominica:/usr/share/zoneinfo/America/Dominica
+Edmonton:/usr/share/zoneinfo/America/Edmonton
+Eirunepe:/usr/share/zoneinfo/America/Eirunepe
+El Salvador:/usr/share/zoneinfo/America/El_Salvador
+Ensenada:/usr/share/zoneinfo/America/Ensenada
+Fort Nelson:/usr/share/zoneinfo/America/Fort_Nelson
+Fort Wayne:/usr/share/zoneinfo/America/Fort_Wayne
+Fortaleza:/usr/share/zoneinfo/America/Fortaleza
+Glace Bay:/usr/share/zoneinfo/America/Glace_Bay
+Godthab:/usr/share/zoneinfo/America/Godthab
+Goose Bay:/usr/share/zoneinfo/America/Goose_Bay
+Grand Turk:/usr/share/zoneinfo/America/Grand_Turk
+Grenada:/usr/share/zoneinfo/America/Grenada
+Guadeloupe:/usr/share/zoneinfo/America/Guadeloupe
+Guatemala:/usr/share/zoneinfo/America/Guatemala
+Guayaquil:/usr/share/zoneinfo/America/Guayaquil
+Guyana:/usr/share/zoneinfo/America/Guyana
+Halifax:/usr/share/zoneinfo/America/Halifax
+Havana:/usr/share/zoneinfo/America/Havana
+Hermosillo:/usr/share/zoneinfo/America/Hermosillo
+Indianapolis:/usr/share/zoneinfo/America/Indiana/Indianapolis
+Knox:/usr/share/zoneinfo/America/Indiana/Knox
+Marengo:/usr/share/zoneinfo/America/Indiana/Marengo
+Petersburg:/usr/share/zoneinfo/America/Indiana/Petersburg
+Tell City:/usr/share/zoneinfo/America/Indiana/Tell_City
+Vevay:/usr/share/zoneinfo/America/Indiana/Vevay
+Vincennes:/usr/share/zoneinfo/America/Indiana/Vincennes
+Winamac:/usr/share/zoneinfo/America/Indiana/Winamac
+Indianapolis:/usr/share/zoneinfo/America/Indianapolis
+Inuvik:/usr/share/zoneinfo/America/Inuvik
+Iqaluit:/usr/share/zoneinfo/America/Iqaluit
+Jamaica:/usr/share/zoneinfo/America/Jamaica
+Jujuy:/usr/share/zoneinfo/America/Jujuy
+Juneau:/usr/share/zoneinfo/America/Juneau
+Louisville:/usr/share/zoneinfo/America/Kentucky/Louisville
+Monticello:/usr/share/zoneinfo/America/Kentucky/Monticello
+Knox IN:/usr/share/zoneinfo/America/Knox_IN
+Kralendijk:/usr/share/zoneinfo/America/Kralendijk
+La Paz:/usr/share/zoneinfo/America/La_Paz
+Lima:/usr/share/zoneinfo/America/Lima
+Los Angeles:/usr/share/zoneinfo/America/Los_Angeles
+Louisville:/usr/share/zoneinfo/America/Louisville
+Lower Princes:/usr/share/zoneinfo/America/Lower_Princes
+Maceio:/usr/share/zoneinfo/America/Maceio
+Managua:/usr/share/zoneinfo/America/Managua
+Manaus:/usr/share/zoneinfo/America/Manaus
+Marigot:/usr/share/zoneinfo/America/Marigot
+Martinique:/usr/share/zoneinfo/America/Martinique
+Matamoros:/usr/share/zoneinfo/America/Matamoros
+Mazatlan:/usr/share/zoneinfo/America/Mazatlan
+Mendoza:/usr/share/zoneinfo/America/Mendoza
+Menominee:/usr/share/zoneinfo/America/Menominee
+Merida:/usr/share/zoneinfo/America/Merida
+Metlakatla:/usr/share/zoneinfo/America/Metlakatla
+Mexico City:/usr/share/zoneinfo/America/Mexico_City
+Miquelon:/usr/share/zoneinfo/America/Miquelon
+Moncton:/usr/share/zoneinfo/America/Moncton
+Monterrey:/usr/share/zoneinfo/America/Monterrey
+Montevideo:/usr/share/zoneinfo/America/Montevideo
+Montreal:/usr/share/zoneinfo/America/Montreal
+Montserrat:/usr/share/zoneinfo/America/Montserrat
+Nassau:/usr/share/zoneinfo/America/Nassau
+New York:/usr/share/zoneinfo/America/New_York
+Nipigon:/usr/share/zoneinfo/America/Nipigon
+Nome:/usr/share/zoneinfo/America/Nome
+Noronha:/usr/share/zoneinfo/America/Noronha
+Beulah:/usr/share/zoneinfo/America/North_Dakota/Beulah
+Center:/usr/share/zoneinfo/America/North_Dakota/Center
+New Salem:/usr/share/zoneinfo/America/North_Dakota/New_Salem
+Nuuk:/usr/share/zoneinfo/America/Nuuk
+Ojinaga:/usr/share/zoneinfo/America/Ojinaga
+Panama:/usr/share/zoneinfo/America/Panama
+Pangnirtung:/usr/share/zoneinfo/America/Pangnirtung
+Paramaribo:/usr/share/zoneinfo/America/Paramaribo
+Phoenix:/usr/share/zoneinfo/America/Phoenix
+Port-au-Prince:/usr/share/zoneinfo/America/Port-au-Prince
+Port of Spain:/usr/share/zoneinfo/America/Port_of_Spain
+Porto Acre:/usr/share/zoneinfo/America/Porto_Acre
+Porto Velho:/usr/share/zoneinfo/America/Porto_Velho
+Puerto Rico:/usr/share/zoneinfo/America/Puerto_Rico
+Punta Arenas:/usr/share/zoneinfo/America/Punta_Arenas
+Rainy River:/usr/share/zoneinfo/America/Rainy_River
+Rankin Inlet:/usr/share/zoneinfo/America/Rankin_Inlet
+Recife:/usr/share/zoneinfo/America/Recife
+Regina:/usr/share/zoneinfo/America/Regina
+Resolute:/usr/share/zoneinfo/America/Resolute
+Rio Branco:/usr/share/zoneinfo/America/Rio_Branco
+Rosario:/usr/share/zoneinfo/America/Rosario
+Santa Isabel:/usr/share/zoneinfo/America/Santa_Isabel
+Santarem:/usr/share/zoneinfo/America/Santarem
+Santiago:/usr/share/zoneinfo/America/Santiago
+Santo Domingo:/usr/share/zoneinfo/America/Santo_Domingo
+Sao Paulo:/usr/share/zoneinfo/America/Sao_Paulo
+Scoresbysund:/usr/share/zoneinfo/America/Scoresbysund
+Shiprock:/usr/share/zoneinfo/America/Shiprock
+Sitka:/usr/share/zoneinfo/America/Sitka
+St Barthelemy:/usr/share/zoneinfo/America/St_Barthelemy
+St Johns:/usr/share/zoneinfo/America/St_Johns
+St Kitts:/usr/share/zoneinfo/America/St_Kitts
+St Lucia:/usr/share/zoneinfo/America/St_Lucia
+St Thomas:/usr/share/zoneinfo/America/St_Thomas
+St Vincent:/usr/share/zoneinfo/America/St_Vincent
+Swift Current:/usr/share/zoneinfo/America/Swift_Current
+Tegucigalpa:/usr/share/zoneinfo/America/Tegucigalpa
+Thule:/usr/share/zoneinfo/America/Thule
+Thunder Bay:/usr/share/zoneinfo/America/Thunder_Bay
+Tijuana:/usr/share/zoneinfo/America/Tijuana
+Toronto:/usr/share/zoneinfo/America/Toronto
+Tortola:/usr/share/zoneinfo/America/Tortola
+Vancouver:/usr/share/zoneinfo/America/Vancouver
+Virgin:/usr/share/zoneinfo/America/Virgin
+Whitehorse:/usr/share/zoneinfo/America/Whitehorse
+Winnipeg:/usr/share/zoneinfo/America/Winnipeg
+Yakutat:/usr/share/zoneinfo/America/Yakutat
+Yellowknife:/usr/share/zoneinfo/America/Yellowknife
+Casey:/usr/share/zoneinfo/Antarctica/Casey
+Davis:/usr/share/zoneinfo/Antarctica/Davis
+DumontDUrville:/usr/share/zoneinfo/Antarctica/DumontDUrville
+Macquarie:/usr/share/zoneinfo/Antarctica/Macquarie
+Mawson:/usr/share/zoneinfo/Antarctica/Mawson
+McMurdo:/usr/share/zoneinfo/Antarctica/McMurdo
+Palmer:/usr/share/zoneinfo/Antarctica/Palmer
+Rothera:/usr/share/zoneinfo/Antarctica/Rothera
+South Pole:/usr/share/zoneinfo/Antarctica/South_Pole
+Syowa:/usr/share/zoneinfo/Antarctica/Syowa
+Troll:/usr/share/zoneinfo/Antarctica/Troll
+Vostok:/usr/share/zoneinfo/Antarctica/Vostok
+Longyearbyen:/usr/share/zoneinfo/Arctic/Longyearbyen
+Aden:/usr/share/zoneinfo/Asia/Aden
+Almaty:/usr/share/zoneinfo/Asia/Almaty
+Amman:/usr/share/zoneinfo/Asia/Amman
+Anadyr:/usr/share/zoneinfo/Asia/Anadyr
+Aqtau:/usr/share/zoneinfo/Asia/Aqtau
+Aqtobe:/usr/share/zoneinfo/Asia/Aqtobe
+Ashgabat:/usr/share/zoneinfo/Asia/Ashgabat
+Ashkhabad:/usr/share/zoneinfo/Asia/Ashkhabad
+Atyrau:/usr/share/zoneinfo/Asia/Atyrau
+Baghdad:/usr/share/zoneinfo/Asia/Baghdad
+Bahrain:/usr/share/zoneinfo/Asia/Bahrain
+Baku:/usr/share/zoneinfo/Asia/Baku
+Bangkok:/usr/share/zoneinfo/Asia/Bangkok
+Barnaul:/usr/share/zoneinfo/Asia/Barnaul
+Beirut:/usr/share/zoneinfo/Asia/Beirut
+Bishkek:/usr/share/zoneinfo/Asia/Bishkek
+Brunei:/usr/share/zoneinfo/Asia/Brunei
+Calcutta:/usr/share/zoneinfo/Asia/Calcutta
+Chita:/usr/share/zoneinfo/Asia/Chita
+Choibalsan:/usr/share/zoneinfo/Asia/Choibalsan
+Chongqing:/usr/share/zoneinfo/Asia/Chongqing
+Chungking:/usr/share/zoneinfo/Asia/Chungking
+Colombo:/usr/share/zoneinfo/Asia/Colombo
+Dacca:/usr/share/zoneinfo/Asia/Dacca
+Damascus:/usr/share/zoneinfo/Asia/Damascus
+Dhaka:/usr/share/zoneinfo/Asia/Dhaka
+Dili:/usr/share/zoneinfo/Asia/Dili
+Dubai:/usr/share/zoneinfo/Asia/Dubai
+Dushanbe:/usr/share/zoneinfo/Asia/Dushanbe
+Famagusta:/usr/share/zoneinfo/Asia/Famagusta
+Gaza:/usr/share/zoneinfo/Asia/Gaza
+Harbin:/usr/share/zoneinfo/Asia/Harbin
+Hebron:/usr/share/zoneinfo/Asia/Hebron
+Ho Chi Minh:/usr/share/zoneinfo/Asia/Ho_Chi_Minh
+Hong Kong:/usr/share/zoneinfo/Asia/Hong_Kong
+Hovd:/usr/share/zoneinfo/Asia/Hovd
+Irkutsk:/usr/share/zoneinfo/Asia/Irkutsk
+Istanbul:/usr/share/zoneinfo/Asia/Istanbul
+Jakarta:/usr/share/zoneinfo/Asia/Jakarta
+Jayapura:/usr/share/zoneinfo/Asia/Jayapura
+Jerusalem:/usr/share/zoneinfo/Asia/Jerusalem
+Kabul:/usr/share/zoneinfo/Asia/Kabul
+Kamchatka:/usr/share/zoneinfo/Asia/Kamchatka
+Karachi:/usr/share/zoneinfo/Asia/Karachi
+Kashgar:/usr/share/zoneinfo/Asia/Kashgar
+Kathmandu:/usr/share/zoneinfo/Asia/Kathmandu
+Katmandu:/usr/share/zoneinfo/Asia/Katmandu
+Khandyga:/usr/share/zoneinfo/Asia/Khandyga
+Kolkata:/usr/share/zoneinfo/Asia/Kolkata
+Krasnoyarsk:/usr/share/zoneinfo/Asia/Krasnoyarsk
+Kuala Lumpur:/usr/share/zoneinfo/Asia/Kuala_Lumpur
+Kuching:/usr/share/zoneinfo/Asia/Kuching
+Kuwait:/usr/share/zoneinfo/Asia/Kuwait
+Macao:/usr/share/zoneinfo/Asia/Macao
+Macau:/usr/share/zoneinfo/Asia/Macau
+Magadan:/usr/share/zoneinfo/Asia/Magadan
+Makassar:/usr/share/zoneinfo/Asia/Makassar
+Manila:/usr/share/zoneinfo/Asia/Manila
+Muscat:/usr/share/zoneinfo/Asia/Muscat
+Nicosia:/usr/share/zoneinfo/Asia/Nicosia
+Novokuznetsk:/usr/share/zoneinfo/Asia/Novokuznetsk
+Novosibirsk:/usr/share/zoneinfo/Asia/Novosibirsk
+Omsk:/usr/share/zoneinfo/Asia/Omsk
+Oral:/usr/share/zoneinfo/Asia/Oral
+Phnom Penh:/usr/share/zoneinfo/Asia/Phnom_Penh
+Pontianak:/usr/share/zoneinfo/Asia/Pontianak
+Pyongyang:/usr/share/zoneinfo/Asia/Pyongyang
+Qatar:/usr/share/zoneinfo/Asia/Qatar
+Qostanay:/usr/share/zoneinfo/Asia/Qostanay
+Qyzylorda:/usr/share/zoneinfo/Asia/Qyzylorda
+Rangoon:/usr/share/zoneinfo/Asia/Rangoon
+Riyadh:/usr/share/zoneinfo/Asia/Riyadh
+Saigon:/usr/share/zoneinfo/Asia/Saigon
+Sakhalin:/usr/share/zoneinfo/Asia/Sakhalin
+Samarkand:/usr/share/zoneinfo/Asia/Samarkand
+Seoul:/usr/share/zoneinfo/Asia/Seoul
+Shanghai:/usr/share/zoneinfo/Asia/Shanghai
+Singapore:/usr/share/zoneinfo/Asia/Singapore
+Srednekolymsk:/usr/share/zoneinfo/Asia/Srednekolymsk
+Taipei:/usr/share/zoneinfo/Asia/Taipei
+Tashkent:/usr/share/zoneinfo/Asia/Tashkent
+Tbilisi:/usr/share/zoneinfo/Asia/Tbilisi
+Tehran:/usr/share/zoneinfo/Asia/Tehran
+Tel Aviv:/usr/share/zoneinfo/Asia/Tel_Aviv
+Thimbu:/usr/share/zoneinfo/Asia/Thimbu
+Thimphu:/usr/share/zoneinfo/Asia/Thimphu
+Tokyo:/usr/share/zoneinfo/Asia/Tokyo
+Tomsk:/usr/share/zoneinfo/Asia/Tomsk
+Ujung Pandang:/usr/share/zoneinfo/Asia/Ujung_Pandang
+Ulaanbaatar:/usr/share/zoneinfo/Asia/Ulaanbaatar
+Ulan Bator:/usr/share/zoneinfo/Asia/Ulan_Bator
+Urumqi:/usr/share/zoneinfo/Asia/Urumqi
+Ust-Nera:/usr/share/zoneinfo/Asia/Ust-Nera
+Vientiane:/usr/share/zoneinfo/Asia/Vientiane
+Vladivostok:/usr/share/zoneinfo/Asia/Vladivostok
+Yakutsk:/usr/share/zoneinfo/Asia/Yakutsk
+Yangon:/usr/share/zoneinfo/Asia/Yangon
+Yekaterinburg:/usr/share/zoneinfo/Asia/Yekaterinburg
+Yerevan:/usr/share/zoneinfo/Asia/Yerevan
+Azores:/usr/share/zoneinfo/Atlantic/Azores
+Bermuda:/usr/share/zoneinfo/Atlantic/Bermuda
+Canary:/usr/share/zoneinfo/Atlantic/Canary
+Cape Verde:/usr/share/zoneinfo/Atlantic/Cape_Verde
+Faeroe:/usr/share/zoneinfo/Atlantic/Faeroe
+Faroe:/usr/share/zoneinfo/Atlantic/Faroe
+Jan Mayen:/usr/share/zoneinfo/Atlantic/Jan_Mayen
+Madeira:/usr/share/zoneinfo/Atlantic/Madeira
+Reykjavik:/usr/share/zoneinfo/Atlantic/Reykjavik
+South Georgia:/usr/share/zoneinfo/Atlantic/South_Georgia
+St Helena:/usr/share/zoneinfo/Atlantic/St_Helena
+Stanley:/usr/share/zoneinfo/Atlantic/Stanley
+ACT:/usr/share/zoneinfo/Australia/ACT
+Adelaide:/usr/share/zoneinfo/Australia/Adelaide
+Brisbane:/usr/share/zoneinfo/Australia/Brisbane
+Broken Hill:/usr/share/zoneinfo/Australia/Broken_Hill
+Canberra:/usr/share/zoneinfo/Australia/Canberra
+Currie:/usr/share/zoneinfo/Australia/Currie
+Darwin:/usr/share/zoneinfo/Australia/Darwin
+Eucla:/usr/share/zoneinfo/Australia/Eucla
+Hobart:/usr/share/zoneinfo/Australia/Hobart
+LHI:/usr/share/zoneinfo/Australia/LHI
+Lindeman:/usr/share/zoneinfo/Australia/Lindeman
+Lord Howe:/usr/share/zoneinfo/Australia/Lord_Howe
+Melbourne:/usr/share/zoneinfo/Australia/Melbourne
+NSW:/usr/share/zoneinfo/Australia/NSW
+North:/usr/share/zoneinfo/Australia/North
+Perth:/usr/share/zoneinfo/Australia/Perth
+Queensland:/usr/share/zoneinfo/Australia/Queensland
+South:/usr/share/zoneinfo/Australia/South
+Sydney:/usr/share/zoneinfo/Australia/Sydney
+Tasmania:/usr/share/zoneinfo/Australia/Tasmania
+Victoria:/usr/share/zoneinfo/Australia/Victoria
+West:/usr/share/zoneinfo/Australia/West
+Yancowinna:/usr/share/zoneinfo/Australia/Yancowinna
+Amsterdam:/usr/share/zoneinfo/Europe/Amsterdam
+Andorra:/usr/share/zoneinfo/Europe/Andorra
+Astrakhan:/usr/share/zoneinfo/Europe/Astrakhan
+Athens:/usr/share/zoneinfo/Europe/Athens
+Belfast:/usr/share/zoneinfo/Europe/Belfast
+Belgrade:/usr/share/zoneinfo/Europe/Belgrade
+Berlin:/usr/share/zoneinfo/Europe/Berlin
+Bratislava:/usr/share/zoneinfo/Europe/Bratislava
+Brussels:/usr/share/zoneinfo/Europe/Brussels
+Bucharest:/usr/share/zoneinfo/Europe/Bucharest
+Budapest:/usr/share/zoneinfo/Europe/Budapest
+Busingen:/usr/share/zoneinfo/Europe/Busingen
+Chisinau:/usr/share/zoneinfo/Europe/Chisinau
+Copenhagen:/usr/share/zoneinfo/Europe/Copenhagen
+Dublin:/usr/share/zoneinfo/Europe/Dublin
+Gibraltar:/usr/share/zoneinfo/Europe/Gibraltar
+Guernsey:/usr/share/zoneinfo/Europe/Guernsey
+Helsinki:/usr/share/zoneinfo/Europe/Helsinki
+Isle of Man:/usr/share/zoneinfo/Europe/Isle_of_Man
+Istanbul:/usr/share/zoneinfo/Europe/Istanbul
+Jersey:/usr/share/zoneinfo/Europe/Jersey
+Kaliningrad:/usr/share/zoneinfo/Europe/Kaliningrad
+Kiev:/usr/share/zoneinfo/Europe/Kiev
+Kirov:/usr/share/zoneinfo/Europe/Kirov
+Kyiv:/usr/share/zoneinfo/Europe/Kyiv
+Lisbon:/usr/share/zoneinfo/Europe/Lisbon
+Ljubljana:/usr/share/zoneinfo/Europe/Ljubljana
+London:/usr/share/zoneinfo/Europe/London
+Luxembourg:/usr/share/zoneinfo/Europe/Luxembourg
+Madrid:/usr/share/zoneinfo/Europe/Madrid
+Malta:/usr/share/zoneinfo/Europe/Malta
+Mariehamn:/usr/share/zoneinfo/Europe/Mariehamn
+Minsk:/usr/share/zoneinfo/Europe/Minsk
+Monaco:/usr/share/zoneinfo/Europe/Monaco
+Moscow:/usr/share/zoneinfo/Europe/Moscow
+Nicosia:/usr/share/zoneinfo/Europe/Nicosia
+Oslo:/usr/share/zoneinfo/Europe/Oslo
+Paris:/usr/share/zoneinfo/Europe/Paris
+Podgorica:/usr/share/zoneinfo/Europe/Podgorica
+Prague:/usr/share/zoneinfo/Europe/Prague
+Riga:/usr/share/zoneinfo/Europe/Riga
+Rome:/usr/share/zoneinfo/Europe/Rome
+Samara:/usr/share/zoneinfo/Europe/Samara
+San Marino:/usr/share/zoneinfo/Europe/San_Marino
+Sarajevo:/usr/share/zoneinfo/Europe/Sarajevo
+Saratov:/usr/share/zoneinfo/Europe/Saratov
+Simferopol:/usr/share/zoneinfo/Europe/Simferopol
+Skopje:/usr/share/zoneinfo/Europe/Skopje
+Sofia:/usr/share/zoneinfo/Europe/Sofia
+Stockholm:/usr/share/zoneinfo/Europe/Stockholm
+Tallinn:/usr/share/zoneinfo/Europe/Tallinn
+Tirane:/usr/share/zoneinfo/Europe/Tirane
+Tiraspol:/usr/share/zoneinfo/Europe/Tiraspol
+Ulyanovsk:/usr/share/zoneinfo/Europe/Ulyanovsk
+Uzhgorod:/usr/share/zoneinfo/Europe/Uzhgorod
+Vaduz:/usr/share/zoneinfo/Europe/Vaduz
+Vatican:/usr/share/zoneinfo/Europe/Vatican
+Vienna:/usr/share/zoneinfo/Europe/Vienna
+Vilnius:/usr/share/zoneinfo/Europe/Vilnius
+Volgograd:/usr/share/zoneinfo/Europe/Volgograd
+Warsaw:/usr/share/zoneinfo/Europe/Warsaw
+Zagreb:/usr/share/zoneinfo/Europe/Zagreb
+Zaporozhye:/usr/share/zoneinfo/Europe/Zaporozhye
+Zurich:/usr/share/zoneinfo/Europe/Zurich
+Antananarivo:/usr/share/zoneinfo/Indian/Antananarivo
+Chagos:/usr/share/zoneinfo/Indian/Chagos
+Christmas:/usr/share/zoneinfo/Indian/Christmas
+Cocos:/usr/share/zoneinfo/Indian/Cocos
+Comoro:/usr/share/zoneinfo/Indian/Comoro
+Kerguelen:/usr/share/zoneinfo/Indian/Kerguelen
+Mahe:/usr/share/zoneinfo/Indian/Mahe
+Maldives:/usr/share/zoneinfo/Indian/Maldives
+Mauritius:/usr/share/zoneinfo/Indian/Mauritius
+Mayotte:/usr/share/zoneinfo/Indian/Mayotte
+Reunion:/usr/share/zoneinfo/Indian/Reunion
+Apia:/usr/share/zoneinfo/Pacific/Apia
+Auckland:/usr/share/zoneinfo/Pacific/Auckland
+Bougainville:/usr/share/zoneinfo/Pacific/Bougainville
+Chatham:/usr/share/zoneinfo/Pacific/Chatham
+Chuuk:/usr/share/zoneinfo/Pacific/Chuuk
+Easter:/usr/share/zoneinfo/Pacific/Easter
+Efate:/usr/share/zoneinfo/Pacific/Efate
+Enderbury:/usr/share/zoneinfo/Pacific/Enderbury
+Fakaofo:/usr/share/zoneinfo/Pacific/Fakaofo
+Fiji:/usr/share/zoneinfo/Pacific/Fiji
+Funafuti:/usr/share/zoneinfo/Pacific/Funafuti
+Galapagos:/usr/share/zoneinfo/Pacific/Galapagos
+Gambier:/usr/share/zoneinfo/Pacific/Gambier
+Guadalcanal:/usr/share/zoneinfo/Pacific/Guadalcanal
+Guam:/usr/share/zoneinfo/Pacific/Guam
+Honolulu:/usr/share/zoneinfo/Pacific/Honolulu
+Johnston:/usr/share/zoneinfo/Pacific/Johnston
+Kanton:/usr/share/zoneinfo/Pacific/Kanton
+Kiritimati:/usr/share/zoneinfo/Pacific/Kiritimati
+Kosrae:/usr/share/zoneinfo/Pacific/Kosrae
+Kwajalein:/usr/share/zoneinfo/Pacific/Kwajalein
+Majuro:/usr/share/zoneinfo/Pacific/Majuro
+Marquesas:/usr/share/zoneinfo/Pacific/Marquesas
+Midway:/usr/share/zoneinfo/Pacific/Midway
+Nauru:/usr/share/zoneinfo/Pacific/Nauru
+Niue:/usr/share/zoneinfo/Pacific/Niue
+Norfolk:/usr/share/zoneinfo/Pacific/Norfolk
+Noumea:/usr/share/zoneinfo/Pacific/Noumea
+Pago Pago:/usr/share/zoneinfo/Pacific/Pago_Pago
+Palau:/usr/share/zoneinfo/Pacific/Palau
+Pitcairn:/usr/share/zoneinfo/Pacific/Pitcairn
+Pohnpei:/usr/share/zoneinfo/Pacific/Pohnpei
+Ponape:/usr/share/zoneinfo/Pacific/Ponape
+Port Moresby:/usr/share/zoneinfo/Pacific/Port_Moresby
+Rarotonga:/usr/share/zoneinfo/Pacific/Rarotonga
+Saipan:/usr/share/zoneinfo/Pacific/Saipan
+Samoa:/usr/share/zoneinfo/Pacific/Samoa
+Tahiti:/usr/share/zoneinfo/Pacific/Tahiti
+Tarawa:/usr/share/zoneinfo/Pacific/Tarawa
+Tongatapu:/usr/share/zoneinfo/Pacific/Tongatapu
+Truk:/usr/share/zoneinfo/Pacific/Truk
+Wake:/usr/share/zoneinfo/Pacific/Wake
+Wallis:/usr/share/zoneinfo/Pacific/Wallis
+Yap:/usr/share/zoneinfo/Pacific/Yap
