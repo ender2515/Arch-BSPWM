@@ -94,12 +94,12 @@ reflector --country Russia,Germany,Belarus --protocol https --latest 15 --sort r
 - Для процессоров **AMD** — `amd-ucode`
 - Для процессоров **Intel** — `intel-ucode`
 
-Установите базовую систему, ядро, прошивки, выбранный микрокод, `NetworkManager` и `PulseAudio`:
+Установите базовую систему, ядро, прошивки, выбранный микрокод, `NetworkManager` и `PipeWire`:
 
 
 
 ```
-pacstrap -K /mnt base linux linux-headers linux-firmware amd-ucode base-devel nano git networkmanager pipewire pipewire-pulse pavucontrol
+pacstrap -K /mnt base linux linux-headers linux-firmware amd-ucode base-devel nano git networkmanager pipewire pipewire-pulse pipewire-alsa wireplumber pavucontrol
 ```
 
 
