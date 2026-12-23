@@ -321,7 +321,6 @@ chmod +x ~/.config/bspwm/bspwmrc
     
     ```
     #!/bin/sh
-    sxhkd &
     exec bspwm
     ```
     
