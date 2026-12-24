@@ -2,8 +2,6 @@
 
 В данном руководстве рассмотрена установка второго чистого Arch Linux на один NVMe SSD, на котором уже установлен первый Arch Linux.
 
-За основу взят [оригинальный гайд Arch-BSPWM](https://github.com/ender2515/Arch-BSPWM/blob/main/documents/arch-installing-ru.md).
-
 ## Основные отличия
 
 - Уменьшение существующего раздела `/dev/nvme0n1p3`.
